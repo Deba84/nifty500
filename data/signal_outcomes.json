@@ -32445,6 +32445,12 @@
           "close": 828.45,
           "r_multiple": 3.3268,
           "bars_observed": 10
+        },
+        "h20": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 814.0,
+          "r_multiple": 2.2412,
+          "bars_observed": 20
         }
       }
     },
@@ -32629,6 +32635,12 @@
           "close": 1262.0,
           "r_multiple": 2.2045,
           "bars_observed": 10
+        },
+        "h20": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 1233.0,
+          "r_multiple": 0.7994,
+          "bars_observed": 20
         }
       }
     },
@@ -37742,6 +37754,12 @@
           "close": 2374.3,
           "r_multiple": 6.5602,
           "bars_observed": 5
+        },
+        "h10": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 2189.2,
+          "r_multiple": 1.4525,
+          "bars_observed": 10
         }
       }
     },
@@ -38415,6 +38433,11 @@
           "close": 217.92,
           "r_multiple": -0.3978,
           "bars_observed": 10
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 11
         }
       }
     },
@@ -38531,6 +38554,12 @@
           "close": 2220.6001,
           "r_multiple": 2.319,
           "bars_observed": 5
+        },
+        "h10": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 2228.8,
+          "r_multiple": 2.5453,
+          "bars_observed": 10
         }
       }
     },
@@ -38616,6 +38645,12 @@
           "close": 4145.0,
           "r_multiple": 4.0958,
           "bars_observed": 5
+        },
+        "h10": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 4267.0,
+          "r_multiple": 2.4884,
+          "bars_observed": 10
         }
       }
     },
@@ -38731,6 +38766,12 @@
           "close": 1110.5,
           "r_multiple": 0.3035,
           "bars_observed": 5
+        },
+        "h10": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 1094.6,
+          "r_multiple": -0.5445,
+          "bars_observed": 10
         }
       }
     },
@@ -38846,6 +38887,12 @@
           "close": 5023.0,
           "r_multiple": 0.6295,
           "bars_observed": 5
+        },
+        "h10": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 5006.5,
+          "r_multiple": 0.4338,
+          "bars_observed": 10
         }
       }
     },
@@ -38963,6 +39010,12 @@
           "close": 193.12,
           "r_multiple": 0.3662,
           "bars_observed": 5
+        },
+        "h10": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 210.0,
+          "r_multiple": 5.56,
+          "bars_observed": 10
         }
       }
     },
@@ -38985,6 +39038,12 @@
           "close": 405.45,
           "r_multiple": 0.3099,
           "bars_observed": 5
+        },
+        "h10": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 407.0,
+          "r_multiple": 0.5365,
+          "bars_observed": 10
         }
       }
     },
@@ -39132,6 +39191,12 @@
           "close": 258.0,
           "r_multiple": 0.2271,
           "bars_observed": 5
+        },
+        "h10": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 254.0,
+          "r_multiple": -0.6904,
+          "bars_observed": 10
         }
       }
     },
@@ -39248,6 +39313,16 @@
           "close": 529.3,
           "r_multiple": 2.6023,
           "bars_observed": 5
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 10
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 10
         }
       }
     },
@@ -39270,6 +39345,12 @@
           "close": 1120.7,
           "r_multiple": 3.2268,
           "bars_observed": 5
+        },
+        "h10": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 1082.0,
+          "r_multiple": 1.0804,
+          "bars_observed": 10
         }
       }
     },
@@ -40842,6 +40923,16 @@
           "close": 44.21,
           "r_multiple": 3.7875,
           "bars_observed": 5
+        },
+        "h10": {
+          "result": "TP1",
+          "event_date": "2026-12-17",
+          "bars_observed": 8
+        },
+        "h20": {
+          "result": "TP1",
+          "event_date": "2026-12-17",
+          "bars_observed": 8
         }
       }
     },
@@ -40908,6 +40999,16 @@
           "close": 898.0,
           "r_multiple": 0.5377,
           "bars_observed": 5
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 8
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 8
         }
       }
     },
@@ -41830,6 +41931,16 @@
           "close": 44.43,
           "r_multiple": 3.5125,
           "bars_observed": 5
+        },
+        "h10": {
+          "result": "TP1",
+          "event_date": "2026-12-17",
+          "bars_observed": 7
+        },
+        "h20": {
+          "result": "TP1",
+          "event_date": "2026-12-17",
+          "bars_observed": 7
         }
       }
     },
@@ -42136,7 +42247,23 @@
       "sl": 3233.0,
       "tp1": 3440.0,
       "tp2": 3539.15,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "TP1",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        },
+        "h10": {
+          "result": "TP1",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        },
+        "h20": {
+          "result": "TP1",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        }
+      }
     },
     {
       "signal_id": "REDINGTON|2026-12-11|PRE_SWEEP|308.12",
@@ -42182,7 +42309,23 @@
       "sl": 874.78,
       "tp1": 953.0,
       "tp2": 1024.8,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        }
+      }
     },
     {
       "signal_id": "VBL|2026-12-11|PRE_SWEEP|415.69",
@@ -42197,7 +42340,23 @@
       "sl": 408.63,
       "tp1": 447.37,
       "tp2": 554.52,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        }
+      }
     },
     {
       "signal_id": "MUTHOOTFIN|2026-12-11|PRE_SWEEP|2477.24",
@@ -42273,7 +42432,23 @@
       "sl": 1858.79,
       "tp1": 2138.82,
       "tp2": 2649.15,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        }
+      }
     },
     {
       "signal_id": "ADANIPORTS|2026-12-11|PRE_SWEEP|1849.29",
@@ -42288,7 +42463,23 @@
       "sl": 1817.92,
       "tp1": 1936.8,
       "tp2": 1979.0,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        }
+      }
     },
     {
       "signal_id": "NLCINDIA|2026-12-11|PRE_SWEEP|224.17",
@@ -42303,7 +42494,23 @@
       "sl": 220.36,
       "tp1": 238.4,
       "tp2": 245.49,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 4
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 4
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 4
+        }
+      }
     },
     {
       "signal_id": "ANANTRAJ|2026-12-11|PRE_SWEEP|442.38",
@@ -42349,7 +42556,23 @@
       "sl": 73.54,
       "tp1": 77.99,
       "tp2": 81.57,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 4
+        }
+      }
     },
     {
       "signal_id": "DCMSHRIRAM|2026-12-11|PRE_SWEEP|879.76",
@@ -42395,7 +42618,14 @@
       "sl": 1115.13,
       "tp1": 937.3,
       "tp2": 899.15,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 1072.6,
+          "r_multiple": 0.0192,
+          "bars_observed": 5
+        }
+      }
     },
     {
       "signal_id": "RRKABEL|2026-12-10|RECLAIMED_WAIT_CHOCH|1655.3",
@@ -42441,7 +42671,14 @@
       "sl": 3194.75,
       "tp1": 3428.8,
       "tp2": 3630.0,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 3329.7,
+          "r_multiple": 1.4474,
+          "bars_observed": 5
+        }
+      }
     },
     {
       "signal_id": "BSOFT|2026-12-10|RECLAIMED_WAIT_CHOCH|288.68",
@@ -42487,7 +42724,14 @@
       "sl": 510.95,
       "tp1": 435.05,
       "tp2": 413.25,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 464.4,
+          "r_multiple": 4.4381,
+          "bars_observed": 5
+        }
+      }
     },
     {
       "signal_id": "HINDPETRO|2026-12-10|RECLAIMED_WAIT_CHOCH|390.07",
@@ -42564,7 +42808,14 @@
       "sl": 430.0,
       "tp1": 370.2,
       "tp2": 354.55,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 423.0,
+          "r_multiple": -0.0278,
+          "bars_observed": 5
+        }
+      }
     },
     {
       "signal_id": "PATANJALI|2026-12-10|RECLAIMED_WAIT_CHOCH|389.54",
@@ -42610,7 +42861,14 @@
       "sl": 3405.73,
       "tp1": 2990.0,
       "tp2": 2676.05,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 3221.0,
+          "r_multiple": 2.2386,
+          "bars_observed": 5
+        }
+      }
     },
     {
       "signal_id": "MRPL|2026-12-10|PRE_SWEEP|158.73",
@@ -42687,7 +42945,14 @@
       "sl": 374.89,
       "tp1": 397.3,
       "tp2": 408.2,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 387.3,
+          "r_multiple": 0.9181,
+          "bars_observed": 5
+        }
+      }
     },
     {
       "signal_id": "CONCOR|2026-12-10|PRE_SWEEP|403.33",
@@ -42702,7 +42967,14 @@
       "sl": 396.49,
       "tp1": 429.5,
       "tp2": 462.2,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 407.0,
+          "r_multiple": 0.5365,
+          "bars_observed": 5
+        }
+      }
     },
     {
       "signal_id": "NESTLEIND|2026-12-10|PRE_SWEEP|1279.05",
@@ -42717,7 +42989,14 @@
       "sl": 1257.35,
       "tp1": 1365.0,
       "tp2": 1514.8,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 1302.0,
+          "r_multiple": 1.0576,
+          "bars_observed": 5
+        }
+      }
     },
     {
       "signal_id": "TMCV|2026-12-10|PRE_SWEEP|411.37",
@@ -42732,7 +43011,14 @@
       "sl": 404.39,
       "tp1": 445.0,
       "tp2": 464.4,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 419.65,
+          "r_multiple": 1.1862,
+          "bars_observed": 5
+        }
+      }
     },
     {
       "signal_id": "APTUS|2026-12-10|PRE_SWEEP|170.39",
@@ -42840,7 +43126,14 @@
       "sl": 4113.95,
       "tp1": 4430.5,
       "tp2": 4755.0,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 4275.0,
+          "r_multiple": 1.2683,
+          "bars_observed": 5
+        }
+      }
     },
     {
       "signal_id": "EICHERMOT|2026-12-10|PRE_SWEEP|8343.28",
@@ -42886,7 +43179,23 @@
       "sl": 1858.79,
       "tp1": 2138.82,
       "tp2": 2649.15,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 5
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 5
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 5
+        }
+      }
     },
     {
       "signal_id": "PIIND|2026-12-10|PRE_SWEEP|1571.54",
@@ -42932,7 +43241,14 @@
       "sl": 251.96,
       "tp1": 273.8,
       "tp2": 301.85,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 254.0,
+          "r_multiple": -0.531,
+          "bars_observed": 5
+        }
+      }
     },
     {
       "signal_id": "AFFLE|2026-12-10|PRE_SWEEP|1581.16",
@@ -43009,7 +43325,14 @@
       "sl": 225.37,
       "tp1": 243.54,
       "tp2": 265.2,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "OPEN_AT_HORIZON",
+          "close": 232.11,
+          "r_multiple": 0.7326,
+          "bars_observed": 5
+        }
+      }
     },
     {
       "signal_id": "ATGL|2026-12-10|PRE_SWEEP|535.92",
@@ -43132,7 +43455,23 @@
       "sl": 154.99,
       "tp1": 144.45,
       "tp2": 125.63,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "TP1",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        },
+        "h10": {
+          "result": "TP1",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        },
+        "h20": {
+          "result": "TP1",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        }
+      }
     },
     {
       "signal_id": "AJANTPHARM|2026-12-15|RECLAIMED_WAIT_CHOCH|3249.89",
@@ -43252,7 +43591,23 @@
       "sl": 436.36,
       "tp1": 461.7,
       "tp2": 492.8,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        }
+      }
     },
     {
       "signal_id": "BEL|2026-12-15|PRE_SWEEP|428.46",
@@ -43312,7 +43667,23 @@
       "sl": 71.81,
       "tp1": 82.8,
       "tp2": 89.75,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        }
+      }
     },
     {
       "signal_id": "SUNPHARMA|2026-12-15|PRE_SWEEP|2042.81",
@@ -43327,7 +43698,23 @@
       "sl": 2077.6,
       "tp1": 1883.7,
       "tp2": 1719.1,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        }
+      }
     },
     {
       "signal_id": "OIL|2026-12-15|PRE_SWEEP|419.89",
@@ -43372,7 +43759,23 @@
       "sl": 1535.12,
       "tp1": 1653.8,
       "tp2": 1799.1,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        }
+      }
     },
     {
       "signal_id": "GLENMARK|2026-12-15|PRE_SWEEP|3078.33",
@@ -43418,7 +43821,23 @@
       "sl": 305.26,
       "tp1": 286.45,
       "tp2": 241.67,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "TP1",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h10": {
+          "result": "TP1",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h20": {
+          "result": "TP1",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        }
+      }
     },
     {
       "signal_id": "HBLENGINE|2026-12-15|PRE_SWEEP|727.8",
@@ -43433,7 +43852,23 @@
       "sl": 715.45,
       "tp1": 774.55,
       "tp2": 865.0,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        }
+      }
     },
     {
       "signal_id": "TORNTPHARM|2026-12-15|PRE_SWEEP|5166.25",
@@ -43479,7 +43914,23 @@
       "sl": 277.67,
       "tp1": 303.9,
       "tp2": 316.65,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        }
+      }
     },
     {
       "signal_id": "CONCOR|2026-12-15|PRE_SWEEP|400.4",
@@ -43614,7 +44065,23 @@
       "sl": 1609.69,
       "tp1": 1811.0,
       "tp2": 2073.0,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        }
+      }
     },
     {
       "signal_id": "WELCORP|2026-12-16|RECLAIMED_WAIT_CHOCH|2195.38",
@@ -43659,7 +44126,23 @@
       "sl": 49.06,
       "tp1": 52.62,
       "tp2": 68.39,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        }
+      }
     },
     {
       "signal_id": "BAJAJHLDNG|2026-12-16|RECLAIMED_WAIT_CHOCH|12202.55",
@@ -43794,7 +44277,23 @@
       "sl": 71.81,
       "tp1": 82.8,
       "tp2": 89.75,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        }
+      }
     },
     {
       "signal_id": "TORNTPHARM|2026-12-16|PRE_SWEEP|5246.98",
@@ -43824,7 +44323,23 @@
       "sl": 2083.49,
       "tp1": 1883.7,
       "tp2": 1719.1,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        }
+      }
     },
     {
       "signal_id": "J&KBANK|2026-12-16|PRE_SWEEP|140.44",
@@ -43869,7 +44384,23 @@
       "sl": 277.67,
       "tp1": 303.9,
       "tp2": 316.65,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        }
+      }
     },
     {
       "signal_id": "ATUL|2026-12-16|PRE_SWEEP|4969.92",
@@ -43914,7 +44445,23 @@
       "sl": 264.08,
       "tp1": 281.1,
       "tp2": 302.3,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        }
+      }
     },
     {
       "signal_id": "SAREGAMA|2026-12-16|PRE_SWEEP|542.63",
@@ -43959,7 +44506,23 @@
       "sl": 873.05,
       "tp1": 933.9,
       "tp2": 1024.8,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 1
+        }
+      }
     },
     {
       "signal_id": "SYRMA|2026-12-16|PRE_SWEEP|1595.18",
@@ -44004,7 +44567,23 @@
       "sl": 190.4,
       "tp1": 213.85,
       "tp2": 220.82,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        }
+      }
     },
     {
       "signal_id": "REDINGTON|2026-12-15|RECLAIMED_WAIT_CHOCH|309.17",
@@ -44064,7 +44643,23 @@
       "sl": 2078.62,
       "tp1": 1883.7,
       "tp2": 1719.1,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        }
+      }
     },
     {
       "signal_id": "NMDC|2026-12-15|PRE_SWEEP|65.28",
@@ -44124,7 +44719,23 @@
       "sl": 3683.9,
       "tp1": 4182.2,
       "tp2": 4462.77,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        }
+      }
     },
     {
       "signal_id": "BLUESTARCO|2026-12-15|PRE_SWEEP|1729.85",
@@ -44139,7 +44750,23 @@
       "sl": 1700.5,
       "tp1": 1805.0,
       "tp2": 1849.8,
-      "outcomes": {}
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-16",
+          "bars_observed": 2
+        }
+      }
     },
     {
       "signal_id": "IDBI|2026-12-15|PRE_SWEEP|74.81",
@@ -44154,6 +44781,412 @@
       "sl": 73.54,
       "tp1": 77.69,
       "tp2": 81.57,
+      "outcomes": {
+        "h5": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        },
+        "h10": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        },
+        "h20": {
+          "result": "SL",
+          "event_date": "2026-12-17",
+          "bars_observed": 2
+        }
+      }
+    },
+    {
+      "signal_id": "CRISIL|2026-12-17|TRIGGER_READY|4025.0",
+      "symbol": "CRISIL",
+      "sector": "Financial Services",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "TRIGGER_READY",
+      "status": "WAIT",
+      "score": 68,
+      "entry_ref": 4025.0,
+      "sl": 3807.57,
+      "tp1": 4625.0,
+      "tp2": 4821.29,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "CLEAN|2026-12-17|RECLAIMED_WAIT_CHOCH|646.34",
+      "symbol": "CLEAN",
+      "sector": "Chemicals",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "RECLAIMED_WAIT_CHOCH",
+      "status": "WAIT",
+      "score": 74,
+      "entry_ref": 646.34,
+      "sl": 635.37,
+      "tp1": 694.0,
+      "tp2": 729.45,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "KFINTECH|2026-12-17|RECLAIMED_WAIT_CHOCH|997.5",
+      "symbol": "KFINTECH",
+      "sector": "Financial Services",
+      "signal_date": "2026-12-17",
+      "direction": "SHORT",
+      "signal_state": "RECLAIMED_WAIT_CHOCH",
+      "status": "WAIT",
+      "score": 74,
+      "entry_ref": 997.5,
+      "sl": 1014.49,
+      "tp1": 956.0,
+      "tp2": 911.7,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "DCMSHRIRAM|2026-12-17|RECLAIMED_WAIT_CHOCH|866.73",
+      "symbol": "DCMSHRIRAM",
+      "sector": "Diversified",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "RECLAIMED_WAIT_CHOCH",
+      "status": "WAIT",
+      "score": 74,
+      "entry_ref": 866.73,
+      "sl": 852.02,
+      "tp1": 912.45,
+      "tp2": 1148.83,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "KPITTECH|2026-12-17|RECLAIMED_WAIT_CHOCH|557.68",
+      "symbol": "KPITTECH",
+      "sector": "Information Technology",
+      "signal_date": "2026-12-17",
+      "direction": "SHORT",
+      "signal_state": "RECLAIMED_WAIT_CHOCH",
+      "status": "WAIT",
+      "score": 74,
+      "entry_ref": 557.68,
+      "sl": 567.18,
+      "tp1": 506.0,
+      "tp2": 470.1,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "SUMICHEM|2026-12-17|RECLAIMED_WAIT_CHOCH|344.69",
+      "symbol": "SUMICHEM",
+      "sector": "Chemicals",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "RECLAIMED_WAIT_CHOCH",
+      "status": "WAIT",
+      "score": 74,
+      "entry_ref": 344.69,
+      "sl": 338.84,
+      "tp1": 365.05,
+      "tp2": 572.05,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "OIL|2026-12-17|RECLAIMED_WAIT_CHOCH|419.89",
+      "symbol": "OIL",
+      "sector": "Oil Gas & Consumable Fuels",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "RECLAIMED_WAIT_CHOCH",
+      "status": "WAIT",
+      "score": 74,
+      "entry_ref": 419.89,
+      "sl": 412.76,
+      "tp1": 437.9,
+      "tp2": 449.1,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "SAGILITY|2026-12-17|RECLAIMED_WAIT_CHOCH|43.41",
+      "symbol": "SAGILITY",
+      "sector": "Information Technology",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "RECLAIMED_WAIT_CHOCH",
+      "status": "WAIT",
+      "score": 74,
+      "entry_ref": 43.41,
+      "sl": 42.67,
+      "tp1": 47.36,
+      "tp2": 53.99,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "HBLENGINE|2026-12-17|RECLAIMED_WAIT_CHOCH|727.8",
+      "symbol": "HBLENGINE",
+      "sector": "Capital Goods",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "RECLAIMED_WAIT_CHOCH",
+      "status": "WAIT",
+      "score": 74,
+      "entry_ref": 727.8,
+      "sl": 715.45,
+      "tp1": 774.55,
+      "tp2": 865.0,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "WELCORP|2026-12-17|RECLAIMED_WAIT_CHOCH|2195.38",
+      "symbol": "WELCORP",
+      "sector": "Capital Goods",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "RECLAIMED_WAIT_CHOCH",
+      "status": "WAIT",
+      "score": 74,
+      "entry_ref": 2195.38,
+      "sl": 2158.13,
+      "tp1": 2412.0,
+      "tp2": 2462.0,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "OFSS|2026-12-17|PRE_SWEEP|9218.9",
+      "symbol": "OFSS",
+      "sector": "Information Technology",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "PRE_SWEEP",
+      "status": "PRIME_WATCH",
+      "score": 86,
+      "entry_ref": 9218.9,
+      "sl": 9062.49,
+      "tp1": 9849.0,
+      "tp2": 10358.0,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "NMDC|2026-12-17|PRE_SWEEP|65.28",
+      "symbol": "NMDC",
+      "sector": "Metals & Mining",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "PRE_SWEEP",
+      "status": "WATCH",
+      "score": 80,
+      "entry_ref": 65.28,
+      "sl": 64.17,
+      "tp1": 68.14,
+      "tp2": 69.58,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "NYKAA|2026-12-17|PRE_SWEEP|383.78",
+      "symbol": "NYKAA",
+      "sector": "Consumer Services",
+      "signal_date": "2026-12-17",
+      "direction": "SHORT",
+      "signal_state": "PRE_SWEEP",
+      "status": "WATCH",
+      "score": 80,
+      "entry_ref": 383.78,
+      "sl": 390.32,
+      "tp1": 357.4,
+      "tp2": 349.3,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "ITC|2026-12-17|PRE_SWEEP|306.04",
+      "symbol": "ITC",
+      "sector": "Fast Moving Consumer Goods",
+      "signal_date": "2026-12-17",
+      "direction": "SHORT",
+      "signal_state": "PRE_SWEEP",
+      "status": "WATCH",
+      "score": 78,
+      "entry_ref": 306.04,
+      "sl": 311.25,
+      "tp1": 264.0,
+      "tp2": 252.8,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "IOC|2026-12-17|PRE_SWEEP|140.79",
+      "symbol": "IOC",
+      "sector": "Oil Gas & Consumable Fuels",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "PRE_SWEEP",
+      "status": "WATCH",
+      "score": 78,
+      "entry_ref": 140.79,
+      "sl": 138.4,
+      "tp1": 150.05,
+      "tp2": 184.96,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "BEL|2026-12-17|PRE_SWEEP|428.46",
+      "symbol": "BEL",
+      "sector": "Capital Goods",
+      "signal_date": "2026-12-17",
+      "direction": "SHORT",
+      "signal_state": "PRE_SWEEP",
+      "status": "WATCH",
+      "score": 77,
+      "entry_ref": 428.46,
+      "sl": 435.76,
+      "tp1": 370.2,
+      "tp2": 354.55,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "DALBHARAT|2026-12-17|PRE_SWEEP|1321.64",
+      "symbol": "DALBHARAT",
+      "sector": "Construction Materials",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "PRE_SWEEP",
+      "status": "WATCH",
+      "score": 76,
+      "entry_ref": 1321.64,
+      "sl": 1299.21,
+      "tp1": 1472.0,
+      "tp2": 1600.0,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "MARICO|2026-12-17|PRE_SWEEP|958.98",
+      "symbol": "MARICO",
+      "sector": "Fast Moving Consumer Goods",
+      "signal_date": "2026-12-17",
+      "direction": "SHORT",
+      "signal_state": "PRE_SWEEP",
+      "status": "WAIT",
+      "score": 74,
+      "entry_ref": 958.98,
+      "sl": 975.31,
+      "tp1": 923.2,
+      "tp2": 778.25,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "PFIZER|2026-12-17|PRE_SWEEP|3732.75",
+      "symbol": "PFIZER",
+      "sector": "Healthcare",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "PRE_SWEEP",
+      "status": "WAIT",
+      "score": 74,
+      "entry_ref": 3732.75,
+      "sl": 3669.42,
+      "tp1": 3963.5,
+      "tp2": 4123.9,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "SAIL|2026-12-17|PRE_SWEEP|153.12",
+      "symbol": "SAIL",
+      "sector": "Metals & Mining",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "PRE_SWEEP",
+      "status": "WAIT",
+      "score": 74,
+      "entry_ref": 153.12,
+      "sl": 150.52,
+      "tp1": 164.0,
+      "tp2": 181.2,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "BLUEDART|2026-12-17|PRE_SWEEP|4467.02",
+      "symbol": "BLUEDART",
+      "sector": "Services",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "PRE_SWEEP",
+      "status": "WAIT",
+      "score": 74,
+      "entry_ref": 4467.02,
+      "sl": 4391.23,
+      "tp1": 4658.3,
+      "tp2": 4774.8,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "POWERGRID|2026-12-17|PRE_SWEEP|270.46",
+      "symbol": "POWERGRID",
+      "sector": "Power",
+      "signal_date": "2026-12-17",
+      "direction": "SHORT",
+      "signal_state": "PRE_SWEEP",
+      "status": "WAIT",
+      "score": 73,
+      "entry_ref": 270.46,
+      "sl": 275.06,
+      "tp1": 261.1,
+      "tp2": 252.42,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "TATACAP|2026-12-17|PRE_SWEEP|341.32",
+      "symbol": "TATACAP",
+      "sector": "Financial Services",
+      "signal_date": "2026-12-17",
+      "direction": "SHORT",
+      "signal_state": "PRE_SWEEP",
+      "status": "WAIT",
+      "score": 72,
+      "entry_ref": 341.32,
+      "sl": 347.13,
+      "tp1": 329.5,
+      "tp2": 317.4,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "HUDCO|2026-12-17|PRE_SWEEP|147.78",
+      "symbol": "HUDCO",
+      "sector": "Financial Services",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "PRE_SWEEP",
+      "status": "WAIT",
+      "score": 72,
+      "entry_ref": 147.78,
+      "sl": 145.28,
+      "tp1": 157.0,
+      "tp2": 175.21,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "HAVELLS|2026-12-17|PRE_SWEEP|1072.14",
+      "symbol": "HAVELLS",
+      "sector": "Consumer Durables",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "PRE_SWEEP",
+      "status": "WAIT",
+      "score": 71,
+      "entry_ref": 1072.14,
+      "sl": 1053.95,
+      "tp1": 1126.5,
+      "tp2": 1221.3,
+      "outcomes": {}
+    },
+    {
+      "signal_id": "J&KBANK|2026-12-17|PRE_SWEEP|140.44",
+      "symbol": "J&KBANK",
+      "sector": "Financial Services",
+      "signal_date": "2026-12-17",
+      "direction": "LONG",
+      "signal_state": "PRE_SWEEP",
+      "status": "WAIT",
+      "score": 71,
+      "entry_ref": 140.44,
+      "sl": 138.06,
+      "tp1": 148.77,
+      "tp2": 170.19,
       "outcomes": {}
     }
   ]
